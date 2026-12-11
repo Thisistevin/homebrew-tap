@@ -1,9 +1,9 @@
 cask "apartt-heft" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.2"
-  sha256 arm:   "f813848c111f14b93446ff51337e9b665be0cdf1d36c9ce449cb86d98e1fb98c",
-         intel: "faf13a6c4a8eb97b7016de53a45067bf87706c9bff779fdf6018f59a58c10c3e"
+  version "0.1.3"
+  sha256 arm:   "7e73ddad3aea0ca9d6d9042ba8162e251a5e560700d8053ba297ca0ccf4c1d0e",
+         intel: "e726ff3b1219c698d49021dcf0727531d575134c7b883f223a834300d765ea59"
 
   url "https://github.com/Thisistevin/apartt-heft/releases/download/v#{version}/Apartt-Heft-#{version}-#{arch}.zip"
   name "Apartt Heft"
